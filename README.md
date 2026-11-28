@@ -1,2 +1,2 @@
 # Krish-demo
-Learning Git
+Learning Github
